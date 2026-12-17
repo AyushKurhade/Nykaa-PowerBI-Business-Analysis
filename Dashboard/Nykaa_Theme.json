@@ -1,0 +1,154 @@
+{
+  "name": "Nykaa Soft Light Pink",
+  "dataColors": [
+    "#F472B6",
+    "#FBCFE8",
+    "#EC4899",
+    "#F9A8D4",
+    "#DB2777",
+    "#FCE7F3",
+    "#FDA4AF",
+    "#CBD5E1"
+  ],
+  "foreground": "#334155",
+  "foregroundNeutralSecondary": "#64748B",
+  "foregroundNeutralTertiary": "#94A3B8",
+  "background": "#FFFFFF",
+  "backgroundLight": "#FFF5F8",
+  "backgroundNeutral": "#E2E8F0",
+  "tableAccent": "#F472B6",
+  "good": "#10B981",
+  "neutral": "#F9A8D4",
+  "bad": "#F43F5E",
+  "maximum": "#EC4899",
+  "center": "#F9A8D4",
+  "minimum": "#FCE7F3",
+  "null": "#E2E8F0",
+  "hyperlink": "#EC4899",
+  "visitedHyperlink": "#DB2777",
+  "textClasses": {
+    "callout": {
+      "fontSize": 22,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E293B"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#334155"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E293B"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#64748B"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#F3E8EE"
+              }
+            },
+            "radius": 8,
+            "width": 1
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 12,
+            "bottom": 12,
+            "left": 15,
+            "right": 15
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 8,
+            "showAxisTitle": false,
+            "gridlineStyle": "dashed"
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 8,
+            "showAxisTitle": false,
+            "gridlineStyle": "dashed"
+          }
+        ],
+        "legend": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 8
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 8,
+            "color": {
+              "solid": {
+                "color": "#475569"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FAF6F8"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FAF6F8"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
